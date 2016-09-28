@@ -1,0 +1,1 @@
+[Denrell (2007): Adaptive Learning and Risk Taking](https://www.dropbox.com/s/mdbftpw2f0sush5/Denrell%20%282007%29.pdf?dl=0)
